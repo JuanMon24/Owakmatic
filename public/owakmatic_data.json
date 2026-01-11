@@ -1,0 +1,466 @@
+[
+  {
+    "id": "01",
+    "Categoria": "CTA Inicial",
+    "SubCategoria": "",
+    "Opciones": [
+      { "Valor": "Pide aquí" },
+      { "Valor": "Aprovecha" },
+      { "Valor": "Compra aquí" },
+      { "Valor": "Conoce" },
+      { "Valor": "Compra fácil" },
+      { "Valor": "Lleva ahora" },
+      { "Valor": "No dejes pasar" },
+      { "Valor": "Ahorra hoy" },
+      { "Valor": "Descubre" },
+      { "Valor": "Agrega al carrito" }
+    ]
+  },
+  {
+    "id": "02",
+    "Categoria": "Sentido de Urgencia",
+    "SubCategoria": "",
+    "Opciones": [
+      { "Valor": "¡No te quedes sin el tuyo!" },
+      { "Valor": "¡Compra antes de que se acabe!" },
+      { "Valor": "¡Aprovecha ahora!" },
+      { "Valor": "Oferta válida por tiempo limitado" },
+      { "Valor": "¡Corre, esta oferta vuela!" },
+      { "Valor": "¡La oportunidad es única!" },
+      { "Valor": "¡No te quedes fuera!" },
+      { "Valor": "Solo quedan pocas unidades" },
+      { "Valor": "¡Esta oferta vuela!" }
+    ]
+  },
+  {
+    "id": "03",
+    "Categoria": "Promoción",
+    "SubCategoria": "",
+    "Opciones": [{
+      "Valor": "Con el",
+      "Nota": "Este texto es una base y se complementa con la información ingresada por el usuario"
+    }]
+  },
+  {
+    "id": "04",
+    "Categoria": "Drivers",
+    "SubCategoria": "",
+    "Opciones": [
+      { "Valor": "Fácil y rápido ¡Pídelo ahora!" },
+      { "Valor": "Sin salir de casa pide los favoritos de tu piel" },
+      { "Valor": "Pide tus productos favoritos sin salir de casa" },
+      { "Valor": "¡Ey para! No bajes más y compra los productos de tu rostro" },
+      { "Valor": "¡No bajes más, compra ahora sin salir de casa!" },
+      { "Valor": "¿Piel sana? Haz clic aquí y lleva los productos ideales" }
+    ]
+  },
+  {
+    "id": "05",
+    "Categoria": "Post Compra",
+    "SubCategoria": "",
+    "Opciones": [
+      { "Valor": "Queremos saber tu opinión, ¡deja tu reseña y ayúdanos a mejorar!" },
+      { "Valor": "¿Tienes preguntas? Nuestro equipo de soporte está aquí" },
+      { "Valor": "¿Todo bien con tu pedido? Contáctanos si necesitas asistencia" },
+      { "Valor": "Tu compra incluye acceso a tutoriales exclusivos, descúbrelos aquí" },
+      { "Valor": "¡Gracias por confiar en nosotros!" },
+      { "Valor": "Te esperamos pronto. Mientras tanto, revisa estas recomendaciones" }
+    ]
+  },
+  {
+    "id": "06",
+    "Categoria": "Valor Agregado",
+    "SubCategoria": "",
+    "Opciones": [
+      { "Valor": "Envío gratis en todas tus compras, sin monto mínimo" },
+      { "Valor": "Compra hoy y obtén un 20% de descuento en tu próxima compra" },
+      { "Valor": "Envío rápido y seguro a cualquier parte del país" },
+      { "Valor": "Garantía extendida sin costo adicional" },
+      { "Valor": "Acceso exclusivo a promociones futuras al registrarte ahora" },
+      { "Valor": "Empaque premium incluido para sorprender a quien tú quieras" }
+    ]
+  },
+  {
+    "id": "07",
+    "Categoria": "Innovación",
+    "SubCategoria": "",
+    "Opciones": [
+      { "Valor": "¡Conoce lo último en tecnología para cuidar tu piel!" },
+      { "Valor": "Descubre nuestra nueva línea, diseñada para sorprenderte" },
+      { "Valor": "Sé el primero en probar nuestra innovación más reciente" },
+      { "Valor": "Un producto nuevo, una experiencia única" },
+      { "Valor": "Nuestra más reciente creación ya está disponible" },
+      { "Valor": "Innovación que transforma: conoce nuestra última tecnología" }
+    ]
+  },
+  {
+    "id": "08",
+    "Categoria": "Testimonios",
+    "SubCategoria": "",
+    "Opciones": [
+      { "Valor": "El 95% de nuestros clientes recomendaría este producto" },
+      { "Valor": "Más de 1 millón de unidades vendidas en el último mes" },
+      { "Valor": "Las reseñas hablan por sí solas: calificado con 4.9/5 estrellas" },
+      { "Valor": "Únete a nuestra comunidad de 50,000 clientes felices" },
+      { "Valor": "El 87% de nuestros clientes repite su compra en menos de un mes" },
+      { "Valor": "Amado por influencers y expertos: ¡descubre por qué!" }
+    ]
+  },
+  {
+    "id": "09",
+    "Categoria": "Seasonalities",
+    "SubCategoria": "Fecha Especial",
+    "Opciones": [
+      { "Valor": "Este día especial" },
+      { "Valor": "Para este día tan especial" },
+      { "Valor": "Para tener en este día especial" },
+      { "Valor": "Para cuidarte en tu día especial" },
+      { "Valor": "Para que puedas disfrutar en tu día especial" },
+      { "Valor": "Y regala en este día especial" },
+      { "Valor": "Para disfrutar en este día especial" },
+      { "Valor": "Y aprovecha este especial" },
+      { "Valor": "Que tienen para ti en este día especial" },
+      { "Valor": "Los regalos de este día especial" }
+    ]
+  },
+  {
+    "id": "10",
+    "Categoria": "Seasonalities",
+    "SubCategoria": "Regreso Clases",
+    "Opciones": [
+      { "Valor": "Este regreso a clases" },
+      { "Valor": "Para este regreso a clases" },
+      { "Valor": "Para regalar en el regreso a clases" },
+      { "Valor": "Para cuidar a tus hijos en su regreso a clases" },
+      { "Valor": "Para que tus hijos disfruten su vuelta a clase" },
+      { "Valor": "Y regala en el regreso a clase" },
+      { "Valor": "Para disfrutar en el regreso a clases" },
+      { "Valor": "Y aprovecha el regreso a clases" },
+      { "Valor": "Que tienen para ti en el regreso a clases" },
+      { "Valor": "Los regalos del regreso a clase" }
+    ]
+  },
+  {
+    "id": "11",
+    "Categoria": "Seasonalities",
+    "SubCategoria": "Dia Padre",
+    "Opciones": [
+      { "Valor": "Este día del padre" },
+      { "Valor": "Para este día del padre" },
+      { "Valor": "Para tener en el día del padre" },
+      { "Valor": "Para cuidar a tu padre en su día" },
+      { "Valor": "Para que tu padre disfrute" },
+      { "Valor": "Y regala este día del padre" },
+      { "Valor": "Para disfrutar este día del padre" },
+      { "Valor": "Y aprovecha este día del padre" },
+      { "Valor": "Que tienen para ti en este día del padre" },
+      { "Valor": "Los regalos del día del padre" }
+    ]
+  },
+  {
+    "id": "12",
+    "Categoria": "Seasonalities",
+    "SubCategoria": "Dia Madre",
+    "Opciones": [
+      { "Valor": "Este día de la madre" },
+      { "Valor": "Para este día de la madre" },
+      { "Valor": "Para regalar en el día de la madre" },
+      { "Valor": "Para cuidar a tu madre en su día" },
+      { "Valor": "Para que mamá disfrute su día" },
+      { "Valor": "Y regala en el día de la madre" },
+      { "Valor": "Para disfrutar en el día de la madre" },
+      { "Valor": "Y aprovecha el día de la madre" },
+      { "Valor": "Que tienen para ti en este día de la madre" },
+      { "Valor": "Los regalos de día de la madre" }
+    ]
+  },
+  {
+    "id": "13",
+    "Categoria": "Seasonalities",
+    "SubCategoria": "Vacaciones",
+    "Opciones": [
+      { "Valor": "Estas vacaciones de verano" },
+      { "Valor": "Para estas vacaciones de verano" },
+      { "Valor": "Para tener en vacaciones de verano" },
+      { "Valor": "Para cuidar a tu familia en vacaciones de verano" },
+      { "Valor": "Para que todos en casa disfruten las vacaciones de verano" },
+      { "Valor": "Y regala estas vacaciones de verano" },
+      { "Valor": "Para disfrutar estas vacaciones de verano" },
+      { "Valor": "Y aprovecha estas vacaciones de verano" },
+      { "Valor": "Que tienen para ti estas vacaciones de verano" },
+      { "Valor": "Los regalos de vacaciones de verano" }
+    ]
+  },
+  {
+    "id": "14",
+    "Categoria": "Seasonalities",
+    "SubCategoria": "Halloween",
+    "Opciones": [
+      { "Valor": "Este Halloween" },
+      { "Valor": "Para este Halloween" },
+      { "Valor": "Para regalar en Halloween" },
+      { "Valor": "Para cuidar a tus hijos en Halloween" },
+      { "Valor": "Para que todos en casa vivan Halloween" },
+      { "Valor": "Y regala en Halloween" },
+      { "Valor": "Para disfrutar en Halloween" },
+      { "Valor": "Y aprovecha el Halloween" },
+      { "Valor": "Que tienen para ti este Halloween" },
+      { "Valor": "Los regalos de Halloween para tus hijos" }
+    ]
+  },
+  {
+    "id": "15",
+    "Categoria": "Seasonalities",
+    "SubCategoria": "New Year",
+    "Opciones": [
+      { "Valor": "Este año nuevo" },
+      { "Valor": "Para este año nuevo" },
+      { "Valor": "Para regalar en año nuevo" },
+      { "Valor": "Para cuidar a tu familia en año nuevo" },
+      { "Valor": "Para que todos en casa vivan en año nuevo" },
+      { "Valor": "Y regala este año nuevo" },
+      { "Valor": "Para disfrutar este año nuevo" },
+      { "Valor": "Y aprovecha este año nuevo" },
+      { "Valor": "Que tienen para ti este año nuevo" },
+      { "Valor": "Los regalos de año nuevo" }
+    ]
+  },
+  {
+    "id": "16",
+    "Categoria": "Seasonalities",
+    "SubCategoria": "San Valentin",
+    "Opciones": [
+      { "Valor": "Este San Valentín" },
+      { "Valor": "Para este San Valentín" },
+      { "Valor": "Para regalar en San Valentín" },
+      { "Valor": "Para cuidar a tu familia en San Valentín" },
+      { "Valor": "Para que todo en casa vivan San Valentín" },
+      { "Valor": "Y regala en San Valentín" },
+      { "Valor": "Para disfrutar en San Valentín" },
+      { "Valor": "Y aprovecha el San Valentín" },
+      { "Valor": "Que tienen para ti este San Valentín" },
+      { "Valor": "Los regalos de San Valentín" }
+    ]
+  },
+  {
+    "id": "17",
+    "Categoria": "Seasonalities",
+    "SubCategoria": "Black Friday",
+    "Opciones": [
+      { "Valor": "Este Black Friday" },
+      { "Valor": "Para este Black Friday" },
+      { "Valor": "Para regalar en Black Friday" },
+      { "Valor": "Para cuidar a tu familia en Black Friday" },
+      { "Valor": "Para que todo en casa vivan el Black Friday" },
+      { "Valor": "Y regala este Black Friday" },
+      { "Valor": "Para disfrutar este Black Friday" },
+      { "Valor": "Y aprovecha este Black Friday" },
+      { "Valor": "Que tienen para ti este Black Friday" },
+      { "Valor": "Los regalos de Black Friday" }
+    ]
+  },
+  {
+    "id": "18",
+    "Categoria": "Seasonalities",
+    "SubCategoria": "Navidad",
+    "Opciones": [
+      { "Valor": "Esta navidad" },
+      { "Valor": "Para esta navidad" },
+      { "Valor": "Para regalar en navidad" },
+      { "Valor": "Para cuidar a tu familia en navidad" },
+      { "Valor": "Para que todo en casa vivan la navidad" },
+      { "Valor": "Y regala esta navidad" },
+      { "Valor": "Para disfrutar esta navidad" },
+      { "Valor": "Y aprovecha esta navidad" },
+      { "Valor": "Que tienen para ti esta navidad" },
+      { "Valor": "Los regalos de navidad" }
+    ]
+  },
+  {
+    "id": "19",
+    "Categoria": "Temporada",
+    "SubCategoria": "Otoño",
+    "Opciones": [
+      { "Valor": "Disponibles este otoño" },
+      { "Valor": "Para iniciar el otoño" },
+      { "Valor": "Para disfrutar el otoño" },
+      { "Valor": "Para gozar este otoño" },
+      { "Valor": "Para este otoño" },
+      { "Valor": "Que llegan con el otoño" },
+      { "Valor": "Para disfrutar de la temporada de otoño" },
+      { "Valor": "Para el otoño" },
+      { "Valor": "En esta temporada de otoño" },
+      { "Valor": "Para vivir el otoño" }
+    ]
+  },
+  {
+    "id": "20",
+    "Categoria": "Temporada",
+    "SubCategoria": "Primavera",
+    "Opciones": [
+      { "Valor": "Disponibles esta primavera" },
+      { "Valor": "Para iniciar la primavera" },
+      { "Valor": "Para disfrutar la primavera" },
+      { "Valor": "Para gozar esta primavera" },
+      { "Valor": "Para esta primavera" },
+      { "Valor": "Que llegan con la primavera" },
+      { "Valor": "Para disfrutar de la temporada primaveral" },
+      { "Valor": "Para la primavera" },
+      { "Valor": "En esta temporada primaveral" },
+      { "Valor": "Para vivir la primavera" }
+    ]
+  },
+  {
+    "id": "21",
+    "Categoria": "Temporada",
+    "SubCategoria": "Verano",
+    "Opciones": [
+      { "Valor": "Disponibles este verano" },
+      { "Valor": "Para iniciar el verano" },
+      { "Valor": "Para disfrutar el verano" },
+      { "Valor": "Para gozar este verano" },
+      { "Valor": "Para este verano" },
+      { "Valor": "Que llegan con el verano" },
+      { "Valor": "Para disfrutar de la temporada verano" },
+      { "Valor": "Para el verano" },
+      { "Valor": "En esta temporada de verano" },
+      { "Valor": "Para vivir el verano" }
+    ]
+  },
+  {
+    "id": "22",
+    "Categoria": "Temporada",
+    "SubCategoria": "Invierno",
+    "Opciones": [
+      { "Valor": "Disponibles este invierno" },
+      { "Valor": "Para iniciar el invierno" },
+      { "Valor": "Para disfrutar el invierno" },
+      { "Valor": "Para gozar este invierno" },
+      { "Valor": "Para este invierno" },
+      { "Valor": "Que llegan con el invierno" },
+      { "Valor": "Para disfrutar de la temporada invernal" },
+      { "Valor": "Para el invierno" },
+      { "Valor": "En esta temporada invernal" },
+      { "Valor": "Para vivir el invierno" }
+    ]
+  },
+  {
+    "id": "23",
+    "Categoria": "Exclusivos",
+    "SubCategoria": "",
+    "Opciones": [
+      { "Valor": "Solo por tiempo limitado" },
+      { "Valor": "Oferta válida hasta agotar existencias" },
+      { "Valor": "Últimos días para acceder a este beneficio" },
+      { "Valor": "¡No te quedes sin el tuyo!" },
+      { "Valor": "Solo para las primeras 50 compras" },
+      { "Valor": "Acceso VIP solo para nuestros clientes más leales" },
+      { "Valor": "Oferta especial para suscriptores" },
+      { "Valor": "Promoción exclusiva para compras en línea" },
+      { "Valor": "Hecho exclusivamente para ti" },
+      { "Valor": "Disponible solo en nuestra preventa especial" }
+    ]
+  },
+  {
+    "id": "23",
+    "Categoria": "Beneficios",
+    "SubCategoria": "",
+    "Opciones": [
+      { "Valor": "Con descuento exclusivo para clientes nuevos" },
+      { "Valor": "Ahorra hasta un 50%" },
+      { "Valor": "Descuentos en compras mayores a $X" },
+      { "Valor": "Compra 2 y obtén 1 gratis" },
+      { "Valor": "Envío gratis a partir de $X" },
+      { "Valor": "Entrega rápida y gratuita" },
+      { "Valor": "Prueba gratuita por 7 días" },
+      { "Valor": "Y gana recompensas exclusivas" },
+      { "Valor": "Y conviértete en miembro VIP" },
+      { "Valor": "Y participa en sorteos" }
+    ]
+  },
+  {
+    "id": "24",
+    "Categoria": "Contexto",
+    "SubCategoria": "Cuidado General",
+    "Opciones": [
+      { "Valor": "Tus productos para tu cuidado" },
+      { "Valor": "Tus productos favoritos" },
+      { "Valor": "Tus productos favoritos de cuidado" },
+      { "Valor": "Las nuevas promociones" },
+      { "Valor": "Tus productos de cuidado" },
+      { "Valor": "Las promociones de locura" },
+      { "Valor": "Tus productos ideales" },
+      { "Valor": "En tus favoritos" },
+      { "Valor": "Las ofertas especiales" },
+      { "Valor": "Y lleva todo" }
+    ]
+  },
+  {
+    "id": "25",
+    "Categoria": "Contexto",
+    "SubCategoria": "Cuidado de la piel",
+    "Opciones": [
+      { "Valor": "Tus productos de cuidado de la piel" },
+      { "Valor": "Tus productos favoritos de la piel" },
+      { "Valor": "Tus productos favoritos de tu piel" },
+      { "Valor": "Las nuevas promociones" },
+      { "Valor": "Tus productos de cuidado personal de tu piel" },
+      { "Valor": "Las promociones de locura" },
+      { "Valor": "Tus productos ideales" },
+      { "Valor": "En tus favoritos" },
+      { "Valor": "Las ofertas especiales" },
+      { "Valor": "Y lleva todo" }
+    ]
+  },
+  {
+    "id": "26",
+    "Categoria": "CTA Final",
+    "SubCategoria": "",
+    "Opciones": [
+      { "Valor": "¡Empieza a comprar!" },
+      { "Valor": "¡Solo tiempo limitado!" },
+      { "Valor": "¡Quedan pocas unidades!" },
+      { "Valor": "¡Llévalo ya!" },
+      { "Valor": "¡No esperes más!" },
+      { "Valor": "¡Pídelo ya!" },
+      { "Valor": "¡Stock limitado!" },
+      { "Valor": "¡Haz tu compra segura!" },
+      { "Valor": "¡Compra ahora!" },
+      { "Valor": "¡Completa tu orden!" }
+    ]
+  },
+  {
+    "id": "27",
+    "Categoria": "CTA Calificativo",
+    "SubCategoria": "",
+    "Opciones": [
+      { "Valor": "Aprovecha esta oferta especial" },
+      { "Valor": "Aprovecha esta oferta increíble" },
+      { "Valor": "Aprovecha esta oferta inigualable" },
+      { "Valor": "Aprovecha esta oferta única" },
+      { "Valor": "Aprovecha esta oferta imperdible" },
+      { "Valor": "Aprovecha esta oferta exclusiva" },
+      { "Valor": "Aprovecha esta oferta irresistible" },
+      { "Valor": "Aprovecha esta oferta inmejorable" },
+      { "Valor": "Aprovecha esta oferta limitada" },
+      { "Valor": "Aprovecha esta oferta sorprendente" }
+    ]
+  },
+  {
+    "id": "28",
+    "Categoria": "Contexto",
+    "SubCategoria": "General",
+    "Opciones": [
+      { "Valor": "Tus productos en promoción" },
+      { "Valor": "Tus productos favoritos" },
+      { "Valor": "Tus productos favoritos de cuidado" },
+      { "Valor": "Las nuevas promociones" },
+      { "Valor": "Tus productos de cuidado" },
+      { "Valor": "Las promociones de locura" },
+      { "Valor": "Tus productos ideales" },
+      { "Valor": "En tus favoritos" },
+      { "Valor": "Las ofertas especiales" },
+      { "Valor": "Y lleva todo" }
+    ]
+  }
+]

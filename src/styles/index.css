@@ -1,0 +1,139 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+
+  &:hover {
+    color: #535bf2;
+  }
+}
+
+body {
+  margin: 0;
+  display: grid;
+  place-items: center;
+  min-width: 320px;
+  height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+.home-button {
+  position: fixed;
+  top: 1.5rem;
+  left: 1.5rem;
+}
+
+.home-icon {
+  width: 35px;
+  height: 35px;
+  color: #fff;
+  stroke: currentColor;
+  transition: color 0.2s;
+}
+
+.home-icon:hover {
+  color: #007bff;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  margin: 0 15px 15px 0;
+  cursor: pointer;
+  transition: border-color 0.25s;
+
+  &:focus,
+  &:focus-visible {
+    outline: 4px auto -webkit-focus-ring-color;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+
+  a {
+    &:hover {
+      color: #747bff;
+    }
+  }
+
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+.wizard-progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 2rem 0;
+  gap: 1rem;
+
+  .step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: bold;
+    color: #aaa;
+
+    &.active {
+      color: #fff;
+
+      .circle {
+        background: #007bff;
+      }
+    }
+
+    .circle {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: #222;
+      border: 2px solid #007bff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      margin-bottom: 0.5rem;
+      font-size: 14px;
+    }
+  }
+
+  .line {
+    flex: 1;
+    height: 4px;
+    background: #333;
+    border-radius: 2px;
+
+    &.filled {
+      background: linear-gradient(to right, #007bff, #0056b3);
+    }
+  }
+}
